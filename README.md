@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🚀 11th Class Python Practicals – Divyansh Shinde
 
 **Learn, Practice & Master Python** – from basics to advanced topics in Class XI Computer Science.  
