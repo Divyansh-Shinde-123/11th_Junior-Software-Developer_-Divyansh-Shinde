@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 11th Class Python Practicals – Divyansh Shinde
 
 **Learn, Practice & Master Python** – from basics to advanced topics in Class XI Computer Science.  
@@ -186,3 +187,7 @@ This repository showcases a comprehensive collection of Python programs covering
 ---
 
 > 🎓 **Python Practicals for Class XI** – *Learn Programming, One Step at a Time!*
+=======
+# 11th_Junior-Software-Developer_Divyansh-Shinde
+🚀 Python Practicals for Class XI – Divyansh Shinde 💻 ( Junior-Software-Developer_Class-11th )
+>>>>>>> 7e58f2f5abd7119eee15509f61a59fe0deb0bbfe
