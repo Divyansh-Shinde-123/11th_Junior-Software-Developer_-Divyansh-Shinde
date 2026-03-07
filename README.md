@@ -53,6 +53,8 @@ Each program is **well-commented, professional, and includes multiple approaches
 | 10 | Multi-Operation Calculator | `10_multi_operation_calculator_Basic.py` | Menu-driven program, functions |
 | 10 | Multi-Operation Calculator | `10_multi_operation_calculator_Advance.py` | Advanced OOP, error handling |
 
+*Additional Task*: Create a Word/Google Doc/LibreOffice file replicating page 1 of the textbook PDF “Junior Software Developer, Grade XI”.
+
 ---
 
 ## 🎯 Program Descriptions
@@ -185,8 +187,7 @@ This repository showcases a comprehensive collection of Python programs covering
 
 ---
 
-> 🎓 **Python Practicals for Class XI** – *Learn Programming, One Step at a Time!*
-=======
+> 🎓 **Python Practicals for Class XI** – *Learn Programming, One Step at a Time!*=======
 # 11th_Junior-Software-Developer_Divyansh-Shinde
 🚀 Python Practicals for Class XI – Divyansh Shinde 💻 ( Junior-Software-Developer_Class-11th )
 >>>>>>> 7e58f2f5abd7119eee15509f61a59fe0deb0bbfe
